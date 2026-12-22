@@ -2,604 +2,604 @@
 <radio xmlns:r="https://schemas.radiodns.org/epg/10"
 	xmlns:e="https://www.worlddab.org/schemas/epgDataTypes/14"
 	xmlns:s="https://www.worlddab.org/schemas/epgSchedule/14">
-	<r:service id="crid://onlineradiobox.com/pcr.fm" xml:lang="en">
-		<e:link url="https://pcr.fm" description="PCR.fm" />
+	<r:service id="crid://http://onlineradiobox.com/ee/pcr/" xml:lang="en">
+		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/d84851e5-288b-4aab-8b6f-d5fb0a7f6588" />
-				<s:time time="2026-12-22T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/969aaa72-0b2e-4005-8249-360aac6bb04c" />
-				<s:time time="2026-12-22T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/4f6d8e2f-b047-401b-a6fb-3ddde4957923" />
-				<s:time time="2026-12-22T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/308745f3-e8a0-4775-adee-f1cd6d3c05ec" />
-				<s:time time="2026-12-22T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e2876907-03e9-4f7e-b216-49276ae6e563" />
-				<s:time time="2026-12-22T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/6f0ac828-a723-44e2-b06e-0a98722527ab" />
-				<s:time time="2026-12-22T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8086b565-5a3f-40f1-85e3-72652a52b562" />
-				<s:time time="2026-12-22T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/6a1deee1-9089-4ebb-8b33-7a983c4f9574" />
-				<s:time time="2026-12-22T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/03ca9089-94f8-4e1a-bf06-f8d2718593a9" />
-				<s:time time="2026-12-22T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b6dc8a7c-8166-4632-96a3-7770120ba95e" />
-				<s:time time="2026-12-22T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e04b0f16-53a8-48f3-ba42-396e114e4369" />
-				<s:time time="2026-12-22T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8f31a850-2211-4edd-ab8d-0ff12f9f01b7" />
-				<s:time time="2026-12-22T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/2d520a70-f101-49fc-9d89-da609a29108f" />
-				<s:time time="2026-12-22T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/16c8ef23-5c3c-4d38-8796-51eca339acec" />
-				<s:time time="2026-12-22T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3841f6ef-24fe-4a3f-9d46-2a0384de630b" />
-				<s:time time="2026-12-22T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/25220e5a-ce9b-4f6d-b69c-21b8a60d4657" />
-				<s:time time="2026-12-22T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7ffe2295-dcfe-490e-bd44-36b8f3728042" />
-				<s:time time="2026-12-22T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5a32a8fb-ab89-4273-9034-495eb7dcf36c" />
-				<s:time time="2026-12-22T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/2dc1e39d-c1ee-4dee-924f-db2b3eaf6e4c" />
-				<s:time time="2026-12-22T18:00:00Z" duration="PT1H00M" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/a4720236-6f9f-4e69-9b1f-655aa82af362" />
-				<s:time time="2026-12-22T19:00:00Z" duration="PT1H00M" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/697ec05d-7548-4764-952d-bcabd3d5467e" />
-				<s:time time="2026-12-22T20:00:00Z" duration="PT1H00M" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7a1abdd9-da46-4626-979e-2b0adbf0e202" />
-				<s:time time="2026-12-22T21:00:00Z" duration="PT1H00M" />
+				<s:time time="T21:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/0c4055b0-0b9e-4ce0-99c5-8400cb4138ed" />
-				<s:time time="2026-12-22T22:00:00Z" duration="PT1H00M" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b7aa43e4-2732-406f-98ac-3d651029fa33" />
-				<s:time time="2026-12-22T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5656f015-6fc4-4d82-bab6-4807926aee2c" />
-				<s:time time="2026-12-23T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/57104427-02d5-4daf-9065-cfc94ed682f8" />
-				<s:time time="2026-12-23T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/a8ec2a42-390b-421a-85cf-df0c24b33235" />
-				<s:time time="2026-12-23T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/9e5525a0-7fdf-4418-90ec-b41bfbde3946" />
-				<s:time time="2026-12-23T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/63bc24eb-0e98-4092-a3a3-a8737c9498d8" />
-				<s:time time="2026-12-23T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/2dc6c371-a622-41de-ae8f-f3636f2a7230" />
-				<s:time time="2026-12-23T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/f6634d5e-6739-4d72-ad21-391880df160b" />
-				<s:time time="2026-12-23T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5b68823e-b2e8-4434-972f-ea51a3ed940a" />
-				<s:time time="2026-12-23T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/03516681-ba0f-47bc-93fc-a46040e1c7e3" />
-				<s:time time="2026-12-23T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8f212546-03cd-45d6-bb13-a19a12d25e9f" />
-				<s:time time="2026-12-23T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/44bbc042-4d64-4efe-9a91-3535ee6009aa" />
-				<s:time time="2026-12-23T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/eec00b66-f4ee-487e-b329-1f5faff97964" />
-				<s:time time="2026-12-23T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3a536d2c-5ab7-4c0b-90f5-5462462af351" />
-				<s:time time="2026-12-23T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/05650060-1743-406f-860c-1d95c839270b" />
-				<s:time time="2026-12-23T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/d76a32a3-422f-4108-8bc2-f5af3eac81d0-r_index-2026-12-23T14:00:00.000Z" />
-				<s:time time="2026-12-23T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/bbada81d-e6bb-4d39-9bc6-e5da4b5ba89e-r_index-2026-12-23T15:00:00.000Z" />
-				<s:time time="2026-12-23T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/32c229f9-2f35-4716-8b09-4a8ccfd43014-r_index-2026-12-23T16:00:00.000Z" />
-				<s:time time="2026-12-23T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ccb7bceb-731f-4ee9-aba7-70217e13b743-r_index-2026-12-23T17:00:00.000Z" />
-				<s:time time="2026-12-23T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/fb3facbd-8e37-493c-9960-b869caff7b52" />
-				<s:time time="2026-12-23T18:00:00Z" duration="PT1H00M" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/032ceceb-ee49-4492-a8df-945d0f767f82" />
-				<s:time time="2026-12-23T19:00:00Z" duration="PT1H00M" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/d42300d9-16b5-43a9-8f53-cd9a10139b62" />
-				<s:time time="2026-12-23T20:00:00Z" duration="PT1H00M" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7eb41ae4-6264-457b-87aa-db44110e94d4" />
-				<s:time time="2026-12-23T21:00:00Z" duration="PT1H00M" />
+				<s:time time="T21:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/4a6db0b1-80dd-414b-942d-3e024ad16eb7" />
-				<s:time time="2026-12-23T22:00:00Z" duration="PT1H00M" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/db57954d-c17a-4a20-84ed-f361a6910e97" />
-				<s:time time="2026-12-23T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/765fa53d-e4a2-474e-a164-a13e911a0eca" />
-				<s:time time="2026-12-24T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/92dc08f5-33a6-4380-ab59-a61d9fd407ee" />
-				<s:time time="2026-12-24T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/38023d24-8bb3-4681-b11a-630b3b4704b5" />
-				<s:time time="2026-12-24T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/bc903908-cbdd-4a87-9497-bcc77ccfc6b6" />
-				<s:time time="2026-12-24T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/db04c3d7-c377-4346-9fea-042079ff4eb5" />
-				<s:time time="2026-12-24T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3aa8e6bf-05a9-417e-b5b4-21a99ab28405" />
-				<s:time time="2026-12-24T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/52a44102-666f-419e-b3e6-d4a5f6a07df4" />
-				<s:time time="2026-12-24T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/1c8c91cf-637d-433e-a430-5a027e5087fc" />
-				<s:time time="2026-12-24T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/f2a55f61-e4e8-4a95-98ff-93f1b30a9745" />
-				<s:time time="2026-12-24T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/6d846d88-cf3c-46a9-91a1-e0e5a65ab561" />
-				<s:time time="2026-12-24T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/83768983-50c6-400e-9a98-07e2e74607fd" />
-				<s:time time="2026-12-24T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/bbf3d21f-6871-473c-9400-e725e13c9583" />
-				<s:time time="2026-12-24T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/0c663aa7-3eb1-4d50-82a7-8d9a956184ad" />
-				<s:time time="2026-12-24T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b19a0959-e66e-4a17-9b88-6c35d095ea15-r_index-2026-12-24T13:00:00.000Z" />
-				<s:time time="2026-12-24T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/bd6eac45-df0a-46ff-b9a8-4071ce446dae-r_index-2026-12-24T14:00:00.000Z" />
-				<s:time time="2026-12-24T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/1ad33c3b-9535-43db-a8a6-20341024f4d4-r_index-2026-12-24T15:00:00.000Z" />
-				<s:time time="2026-12-24T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5c5f9936-e559-4699-8f8f-432f78d34fc8-r_index-2026-12-24T16:00:00.000Z" />
-				<s:time time="2026-12-24T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/1efd83bd-c8c4-46da-ad07-996efab96afa-r_index-2026-12-24T17:00:00.000Z" />
-				<s:time time="2026-12-24T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3508d799-30ee-4f6a-b689-89fba25d72dc" />
-				<s:time time="2026-12-24T18:00:00Z" duration="PT1H00M" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/fd81a4ee-0d98-4129-ba6e-88081b137d8d" />
-				<s:time time="2026-12-24T19:00:00Z" duration="PT1H00M" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e" />
-				<s:time time="2026-12-24T20:00:00Z" duration="PT1H00M" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/98247d67-acaa-40bc-932d-a712b1507885" />
-				<s:time time="2026-12-24T21:00:00Z" duration="PT1H00M" />
+				<s:time time="T21:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ac911f4d-f14f-401b-b5d8-81a3b5202083" />
-				<s:time time="2026-12-24T22:00:00Z" duration="PT1H00M" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3185d8e6-60ec-41c4-8ebf-069545ea2f71" />
-				<s:time time="2026-12-24T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8c98eb28-3ff2-44b5-b2c3-ba85df8f9e49" />
-				<s:time time="2026-12-25T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/246fd208-cf58-47a8-9d64-15b60fec6aa2" />
-				<s:time time="2026-12-25T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7b140793-878e-4d63-86cc-8a274efc605f" />
-				<s:time time="2026-12-25T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/6d30cbd7-e9b1-499f-b5e2-d96d581ce19b" />
-				<s:time time="2026-12-25T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/1186c327-8a40-44a6-a724-5eac31362728" />
-				<s:time time="2026-12-25T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/997ab00d-e0f4-4117-8bab-280af97794f8" />
-				<s:time time="2026-12-25T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/0edc7584-10a8-46a0-ba28-6799331442ac" />
-				<s:time time="2026-12-25T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/70e4de62-e0c2-416c-af7a-b8d5acb95f43" />
-				<s:time time="2026-12-25T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/a7f8fd77-5377-4874-a24a-fc49625f2967" />
-				<s:time time="2026-12-25T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/35421c86-1c0f-4041-a65c-c605d6939941" />
-				<s:time time="2026-12-25T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e404f2ca-26e5-4afb-b4a5-08c674bdf273" />
-				<s:time time="2026-12-25T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b3d93ff8-38e2-4f74-bc6b-38f3fd068c02" />
-				<s:time time="2026-12-25T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5a0988a1-f16a-4fb9-a383-d4abd8418770" />
-				<s:time time="2026-12-25T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/2a476455-026a-4b32-a915-36bdc93a2ed9-r_index-2026-12-25T13:00:00.000Z" />
-				<s:time time="2026-12-25T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/373edd1b-fc4f-4113-b22b-04b30ef873d4-r_index-2026-12-25T14:00:00.000Z" />
-				<s:time time="2026-12-25T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/074bd241-52e5-4a11-8b56-c9ef13315204-r_index-2026-12-25T15:00:00.000Z" />
-				<s:time time="2026-12-25T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/09f0c272-4331-4495-94cc-e46ae32df355-r_index-2026-12-25T16:00:00.000Z" />
-				<s:time time="2026-12-25T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7a0ba2fe-4678-4fe5-b9de-bba787fc26da-r_index-2026-12-25T17:00:00.000Z" />
-				<s:time time="2026-12-25T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e5e71198-4d3a-413d-b174-88c3d7213355" />
-				<s:time time="2026-12-25T18:00:00Z" duration="PT1H00M" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/aef11616-08d8-4bb7-bbea-bd94cf62aa49" />
-				<s:time time="2026-12-25T19:00:00Z" duration="PT1H00M" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/76e8eb76-3bde-4237-8fba-36da0c0df35d" />
-				<s:time time="2026-12-25T20:00:00Z" duration="PT1H00M" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b75fa26a-83aa-4750-8d77-e21f97007aea" />
-				<s:time time="2026-12-25T21:00:00Z" duration="PT1H00M" />
+				<s:time time="T21:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3e572e6c-5eaa-4f68-b920-8ebacc9a775f" />
-				<s:time time="2026-12-25T22:00:00Z" duration="PT1H00M" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/63dcc8d5-c867-40e4-9bba-1409665259d1" />
-				<s:time time="2026-12-25T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/cf11813b-a5d4-4663-a01f-100494bafbf1" />
-				<s:time time="2026-12-26T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/c149b273-7989-473b-a156-268b2fd5e277" />
-				<s:time time="2026-12-26T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/17ee1807-838a-4643-8a1f-7e910cfb4ff0" />
-				<s:time time="2026-12-26T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/2988f37f-d49f-4029-b725-dc78ce6543c7" />
-				<s:time time="2026-12-26T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/dbeefc34-9084-4f0d-b843-20eb2b42e63c" />
-				<s:time time="2026-12-26T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/5ccedc8f-3e11-4787-a2be-a9f803cffc38" />
-				<s:time time="2026-12-26T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/998ea957-2b6d-4334-89d6-038199e2fdab" />
-				<s:time time="2026-12-26T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/677280ae-813d-4d92-8b56-4f294ec49dcd" />
-				<s:time time="2026-12-26T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/7cae4f58-096a-492b-9408-3a59948510a9" />
-				<s:time time="2026-12-26T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/db78e1f0-c606-4887-84ef-0955be342acc" />
-				<s:time time="2026-12-26T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/dac96b76-0768-4c98-acc4-d2925074accb" />
-				<s:time time="2026-12-26T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/398ef6de-d64a-4567-99e7-63430dd73bf8" />
-				<s:time time="2026-12-26T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ad2b1429-12ee-4c1f-b1c6-07dc8768e317" />
-				<s:time time="2026-12-26T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b5da1fe1-c8fa-4f80-a244-75ebb8232820-r_index-2026-12-26T13:00:00.000Z" />
-				<s:time time="2026-12-26T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/92de1613-3408-4b2c-a213-447b4d9d125c-r_index-2026-12-26T14:00:00.000Z" />
-				<s:time time="2026-12-26T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/811855dc-b829-4612-b3ad-600d8bc044c1-r_index-2026-12-26T15:00:00.000Z" />
-				<s:time time="2026-12-26T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/df8ebd37-be82-4964-935f-7f9ace2c4ae4-r_index-2026-12-26T16:00:00.000Z" />
-				<s:time time="2026-12-26T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/aa77d056-0bce-4aa8-9301-063ea7809d46-r_index-2026-12-26T17:00:00.000Z" />
-				<s:time time="2026-12-26T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/63ad8967-278e-45d0-af32-e0ab440f1177" />
-				<s:time time="2026-12-26T18:00:00Z" duration="PT1H00M" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/352da78a-1713-481c-9db7-b4a60c1904f2" />
-				<s:time time="2026-12-26T19:00:00Z" duration="PT1H00M" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/6cb9c5e5-0e64-4d2c-8f68-d875adcbebed" />
-				<s:time time="2026-12-26T20:00:00Z" duration="PT1H00M" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/12603198-34b3-4c0d-a9a6-15f2cb1062d4" />
-				<s:time time="2026-12-26T21:00:00Z" duration="PT1H00M" />
+				<s:time time="T21:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/a3501158-5ee9-425b-b45c-aec55c91bbd3" />
-				<s:time time="2026-12-26T22:00:00Z" duration="PT1H00M" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/18e68755-469d-4db5-ae05-57825feef42d-r_index-2026-12-26T23:00:00.000Z" />
-				<s:time time="2026-12-26T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="SA" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ca2635ce-cebd-4783-8a2a-c223eafff66b" />
-				<s:time time="2026-12-27T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/213f70dd-7a5c-4ea3-a153-1e0608c4cf30" />
-				<s:time time="2026-12-27T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/9429f07f-d039-480c-bde1-b966c015f23f" />
-				<s:time time="2026-12-27T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/beccec71-661b-4578-b14f-5ed12746f0e1" />
-				<s:time time="2026-12-27T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/0e95df24-c2e9-4a35-888c-6e98f214bdf9" />
-				<s:time time="2026-12-27T04:00:00Z" duration="PT1H00M" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8cdaa681-a126-4d89-8bc5-36902bf6c56c" />
-				<s:time time="2026-12-27T05:00:00Z" duration="PT1H00M" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8ecdb2c2-64c1-4d66-88f9-ac97a02317f2" />
-				<s:time time="2026-12-27T06:00:00Z" duration="PT1H00M" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ffad7680-3831-4452-87ae-f97ae9fe22ab" />
-				<s:time time="2026-12-27T07:00:00Z" duration="PT1H00M" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/3f6ec6cd-8466-4874-b339-00634367bfd9" />
-				<s:time time="2026-12-27T08:00:00Z" duration="PT1H00M" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/d40a6a46-76b2-4461-949c-18411e611f98" />
-				<s:time time="2026-12-27T09:00:00Z" duration="PT1H00M" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/ef225e89-c3f7-4f6e-bcb7-97efd944f8c6" />
-				<s:time time="2026-12-27T10:00:00Z" duration="PT1H00M" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/dbfca908-70aa-4768-aed7-ee7bb3325d7c" />
-				<s:time time="2026-12-27T11:00:00Z" duration="PT1H00M" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/704a5fc6-c7bc-4ad2-a5af-da20df7e29ca" />
-				<s:time time="2026-12-27T12:00:00Z" duration="PT1H00M" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e2ba55b0-e00d-41ba-adaf-144fc5274054-r_index-2026-12-27T13:00:00.000Z" />
-				<s:time time="2026-12-27T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/df6183b2-3555-4b10-833d-92fad7271b51-r_index-2026-12-27T14:00:00.000Z" />
-				<s:time time="2026-12-27T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/f7166c10-7ebb-4d0d-a253-6e66836153ec-r_index-2026-12-27T15:00:00.000Z" />
-				<s:time time="2026-12-27T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/9e5e2a85-e4fb-4c89-a0a5-6fbe02d04b09-r_index-2026-12-27T16:00:00.000Z" />
-				<s:time time="2026-12-27T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e9bd6ce2-ed05-4a36-ae65-add2a06f4748-r_index-2026-12-27T17:00:00.000Z" />
-				<s:time time="2026-12-27T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/a219121d-d3a1-4bd9-98fe-c715b6bd8934" />
-				<s:time time="2026-12-27T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/b1898fff-8f83-4ddc-b814-78b5a17f12e5" />
-				<s:time time="2026-12-28T00:00:00Z" duration="PT1H00M" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/deed6947-759d-44d7-a55d-801d78de551c" />
-				<s:time time="2026-12-28T01:00:00Z" duration="PT1H00M" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e5db877b-a4d8-4d34-bd6d-7bd74c17d400" />
-				<s:time time="2026-12-28T02:00:00Z" duration="PT1H00M" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/320599b1-db69-4f71-b6f3-e4405bd13763" />
-				<s:time time="2026-12-28T03:00:00Z" duration="PT1H00M" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/aaf149fa-2256-45d1-a258-b06d017c6474-r_index-2026-12-28T13:00:00.000Z" />
-				<s:time time="2026-12-28T13:00:00Z" duration="PT1H00M" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8e171265-bde5-4e1d-a02c-9c75e0ce786c-r_index-2026-12-28T14:00:00.000Z" />
-				<s:time time="2026-12-28T14:00:00Z" duration="PT1H00M" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/c592b17b-4cf3-4781-a3b0-358f1658ebdf-r_index-2026-12-28T15:00:00.000Z" />
-				<s:time time="2026-12-28T15:00:00Z" duration="PT1H00M" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/57f0d68c-3984-4d25-90ff-36cde7919829-r_index-2026-12-28T16:00:00.000Z" />
-				<s:time time="2026-12-28T16:00:00Z" duration="PT1H00M" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/0367dc95-73d6-4ed4-8bac-c48bb489b7c6-r_index-2026-12-28T17:00:00.000Z" />
-				<s:time time="2026-12-28T17:00:00Z" duration="PT1H00M" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/9ec3c22b-526e-48fe-b1af-53f38470be73" />
-				<s:time time="2026-12-28T23:00:00Z" duration="PT1H00M" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 		</s:schedule>
 	</r:service>
