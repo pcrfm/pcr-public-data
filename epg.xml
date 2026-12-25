@@ -6,62 +6,6 @@
 		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/83768983-50c6-400e-9a98-07e2e74607fd" />
-				<s:time time="T10:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/bbf3d21f-6871-473c-9400-e725e13c9583" />
-				<s:time time="T11:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/0c663aa7-3eb1-4d50-82a7-8d9a956184ad" />
-				<s:time time="T12:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/edbacaf5-062c-4e89-83be-bf19e1fa0911" />
-				<s:time time="T13:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/1bed4645-631a-465d-aba5-49295783bcdf" />
-				<s:time time="T14:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/23e41e74-492b-46a4-a954-dfec70b46d1e" />
-				<s:time time="T15:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/54f516ed-bc09-4c08-a901-7851ca94f72b" />
-				<s:time time="T16:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/82c7161d-ed37-4168-9e36-fb0a91cfb5bc" />
-				<s:time time="T17:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/3508d799-30ee-4f6a-b689-89fba25d72dc" />
-				<s:time time="T18:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/fd81a4ee-0d98-4129-ba6e-88081b137d8d" />
-				<s:time time="T19:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e" />
-				<s:time time="T20:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/98247d67-acaa-40bc-932d-a712b1507885" />
-				<s:time time="T21:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/ac911f4d-f14f-401b-b5d8-81a3b5202083" />
-				<s:time time="T22:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/3185d8e6-60ec-41c4-8ebf-069545ea2f71" />
-				<s:time time="T23:00:00" duration="PT1H00M" recurs="TH" />
-			</s:programme>
-			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/8c98eb28-3ff2-44b5-b2c3-ba85df8f9e49" />
 				<s:time time="T00:00:00" duration="PT1H00M" recurs="FR" />
 			</s:programme>
@@ -553,78 +497,68 @@
 				<e:memberOf id="crid://pcr.fm/show/69835ca7-3154-4c9d-937d-fc5ddb423443" />
 				<s:time time="T23:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/55622dba-98a1-4668-9864-3b416eae34b9" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/b71a02de-2210-42f9-a98e-d80b2243ccf3" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/8f296d76-1fa1-48ff-8849-1f4352bd2aee" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/485793b1-380b-45a0-9b12-ef2a598d3ed5" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/2dc6c371-a622-41de-ae8f-f3636f2a7230" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/9dbc53a2-045f-4e00-b6fb-6b804c1a7605" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/03ca9089-94f8-4e1a-bf06-f8d2718593a9" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/ca2ef676-f7df-465c-b72e-9341c7ccd4c6" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/a4720236-6f9f-4e69-9b1f-655aa82af362" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/b19a0959-e66e-4a17-9b88-6c35d095ea15-r_index-2026-12-31T13:00:00.000Z" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/bd6eac45-df0a-46ff-b9a8-4071ce446dae-r_index-2026-12-31T14:00:00.000Z" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/1ad33c3b-9535-43db-a8a6-20341024f4d4-r_index-2026-12-31T15:00:00.000Z" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/5c5f9936-e559-4699-8f8f-432f78d34fc8-r_index-2026-12-31T16:00:00.000Z" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/9d0d9bbc-e475-4e54-9095-e5e4547894ce" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/bab2498a-8b32-4e01-806f-d07e28de983c" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="TH" />
+			</s:programme>
 		</s:schedule>
 	</r:service>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/83768983-50c6-400e-9a98-07e2e74607fd">
-		<e:shortName>Michael B DJ (IT) - House Planet</e:shortName>
-		<e:longName>Michael B DJ (IT) - House Planet</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bbf3d21f-6871-473c-9400-e725e13c9583">
-		<e:shortName>Chouaib Nadif (MA) - Afro nature</e:shortName>
-		<e:longName>Chouaib Nadif (MA) - Afro nature</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0c663aa7-3eb1-4d50-82a7-8d9a956184ad">
-		<e:shortName>ROOM 21 - Massimo Conte (IT) Dec</e:shortName>
-		<e:longName>ROOM 21 - Massimo Conte (IT) Dec</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/edbacaf5-062c-4e89-83be-bf19e1fa0911">
-		<e:shortName>PULSE Radio Show - Logan (HU)</e:shortName>
-		<e:longName>PULSE Radio Show - Logan (HU)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/1bed4645-631a-465d-aba5-49295783bcdf">
-		<e:shortName>Club Beatz - by Indy Lopez (ES)</e:shortName>
-		<e:longName>Club Beatz - by Indy Lopez (ES)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/23e41e74-492b-46a4-a954-dfec70b46d1e">
-		<e:shortName>Wh0 Plays Sessions</e:shortName>
-		<e:longName>Wh0 Plays Sessions</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/54f516ed-bc09-4c08-a901-7851ca94f72b">
-		<e:shortName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:shortName>
-		<e:longName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/82c7161d-ed37-4168-9e36-fb0a91cfb5bc">
-		<e:shortName>Sugarstarr's House Party</e:shortName>
-		<e:longName>Sugarstarr's House Party</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/3508d799-30ee-4f6a-b689-89fba25d72dc">
-		<e:shortName>DJ MAANU (IN) - Deep House Mix</e:shortName>
-		<e:longName>DJ MAANU (IN) - Deep House Mix</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/fd81a4ee-0d98-4129-ba6e-88081b137d8d">
-		<e:shortName>Dj Patisso (IT) - PODCAST N.10</e:shortName>
-		<e:longName>Dj Patisso (IT) - PODCAST N.10</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e">
-		<e:shortName>Manuele Biagiotti (IT) - Build 075 Session</e:shortName>
-		<e:longName>Manuele Biagiotti (IT) - Build 075 Session</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/98247d67-acaa-40bc-932d-a712b1507885">
-		<e:shortName>Ilka Lichi (TR) - Blue Room 004</e:shortName>
-		<e:longName>Ilka Lichi (TR) - Blue Room 004</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/ac911f4d-f14f-401b-b5d8-81a3b5202083">
-		<e:shortName>Fabio Salvati (IT) - Studio Mix</e:shortName>
-		<e:longName>Fabio Salvati (IT) - Studio Mix</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/3185d8e6-60ec-41c4-8ebf-069545ea2f71">
-		<e:shortName>MY HOUSE BABE RADIO SHOW by Escobar TR</e:shortName>
-		<e:longName>MY HOUSE BABE RADIO SHOW by Escobar TR</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/8c98eb28-3ff2-44b5-b2c3-ba85df8f9e49">
 		<e:shortName>.Visions by Lorenzo Spano</e:shortName>
 		<e:longName>.Visions by Lorenzo Spano</e:longName>
@@ -1238,6 +1172,81 @@
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/69835ca7-3154-4c9d-937d-fc5ddb423443">
 		<e:shortName>PULSE Radio Show - Logan (HU)</e:shortName>
 		<e:longName>PULSE Radio Show - Logan (HU)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/55622dba-98a1-4668-9864-3b416eae34b9">
+		<e:shortName>Clubbeatz - Indy Lopez (ES)</e:shortName>
+		<e:longName>Clubbeatz - Indy Lopez (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/b71a02de-2210-42f9-a98e-d80b2243ccf3">
+		<e:shortName>Wh0 Plays Sessions</e:shortName>
+		<e:longName>Wh0 Plays Sessions</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/8f296d76-1fa1-48ff-8849-1f4352bd2aee">
+		<e:shortName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:shortName>
+		<e:longName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/485793b1-380b-45a0-9b12-ef2a598d3ed5">
+		<e:shortName>Sugarstarr's (AUT) - House Party</e:shortName>
+		<e:longName>Sugarstarr's (AUT) - House Party</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/2dc6c371-a622-41de-ae8f-f3636f2a7230">
+		<e:shortName>Leon Hogg (UK) - Jackin House</e:shortName>
+		<e:longName>Leon Hogg (UK) - Jackin House</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9dbc53a2-045f-4e00-b6fb-6b804c1a7605">
+		<e:shortName>JFER (ES) - Guest Mix</e:shortName>
+		<e:longName>JFER (ES) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/03ca9089-94f8-4e1a-bf06-f8d2718593a9">
+		<e:shortName>David Mez (ES) - Rhythm is Rhytm</e:shortName>
+		<e:longName>David Mez (ES) - Rhythm is Rhytm</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/ca2ef676-f7df-465c-b72e-9341c7ccd4c6">
+		<e:shortName>TeddyT (UK) - The Undergound Sounds of London</e:shortName>
+		<e:longName>TeddyT (UK) - The Undergound Sounds of London</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/a4720236-6f9f-4e69-9b1f-655aa82af362">
+		<e:shortName>Neno F (US) - Promo</e:shortName>
+		<e:longName>Neno F (US) - Promo</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/b19a0959-e66e-4a17-9b88-6c35d095ea15-r_index-2026-12-31T13:00:00.000Z">
+		<e:shortName>PULSE Radio Show</e:shortName>
+		<e:longName>PULSE Radio Show</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bd6eac45-df0a-46ff-b9a8-4071ce446dae-r_index-2026-12-31T14:00:00.000Z">
+		<e:shortName>Club Beatz - by Indy Lopez (ES)</e:shortName>
+		<e:longName>Club Beatz - by Indy Lopez (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/1ad33c3b-9535-43db-a8a6-20341024f4d4-r_index-2026-12-31T15:00:00.000Z">
+		<e:shortName>Wh0 Plays Sessions</e:shortName>
+		<e:longName>Wh0 Plays Sessions</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/5c5f9936-e559-4699-8f8f-432f78d34fc8-r_index-2026-12-31T16:00:00.000Z">
+		<e:shortName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:shortName>
+		<e:longName>SLAVE TO THE RHYTHM - Joe T Vannelli (IT)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9d0d9bbc-e475-4e54-9095-e5e4547894ce">
+		<e:shortName>Sugarstarr's House Party</e:shortName>
+		<e:longName>Sugarstarr's House Party</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bab2498a-8b32-4e01-806f-d07e28de983c">
+		<e:shortName>MY HOUSE BABE RADIO SHOW by Escobar TR</e:shortName>
+		<e:longName>MY HOUSE BABE RADIO SHOW by Escobar TR</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
 </radio>
