@@ -6,10 +6,6 @@
 		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/704a5fc6-c7bc-4ad2-a5af-da20df7e29ca" />
-				<s:time time="T12:00:00" duration="PT1H00M" recurs="SU" />
-			</s:programme>
-			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/e2ba55b0-e00d-41ba-adaf-144fc5274054-r_index-2026-12-27T13:00:00.000Z" />
 				<s:time time="T13:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
@@ -122,7 +118,7 @@
 				<s:time time="T16:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/0367dc95-73d6-4ed4-8bac-c48bb489b7c6-r_index-2026-12-28T17:00:00.000Z" />
+				<e:memberOf id="crid://pcr.fm/show/e8b2502f-1b8a-4fad-a0b0-82d8f33eafa7" />
 				<s:time time="T17:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
 			<s:programme>
@@ -310,7 +306,7 @@
 				<s:time time="T15:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/32c229f9-2f35-4716-8b09-4a8ccfd43014-r_index-2026-12-30T16:00:00.000Z" />
+				<e:memberOf id="crid://pcr.fm/show/43c0e405-fc77-463a-9eae-efcdcce3237c" />
 				<s:time time="T16:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
 			<s:programme>
@@ -531,11 +527,6 @@
 			</s:programme>
 		</s:schedule>
 	</r:service>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/704a5fc6-c7bc-4ad2-a5af-da20df7e29ca">
-		<e:shortName>Mevil (BR) - Guest Mix</e:shortName>
-		<e:longName>Mevil (BR) - Guest Mix</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/e2ba55b0-e00d-41ba-adaf-144fc5274054-r_index-2026-12-27T13:00:00.000Z">
 		<e:shortName>Dirty Disco</e:shortName>
 		<e:longName>Dirty Disco</e:longName>
@@ -676,7 +667,7 @@
 		<e:longName>Rhythmic Layers - MANI (UK)</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0367dc95-73d6-4ed4-8bac-c48bb489b7c6-r_index-2026-12-28T17:00:00.000Z">
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/e8b2502f-1b8a-4fad-a0b0-82d8f33eafa7">
 		<e:shortName>Electronics - GMar (GR)</e:shortName>
 		<e:longName>Electronics - GMar (GR)</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
@@ -911,9 +902,9 @@
 		<e:longName>Revival Melodic - Luisma Ferrera</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/32c229f9-2f35-4716-8b09-4a8ccfd43014-r_index-2026-12-30T16:00:00.000Z">
-		<e:shortName>Week Breaker -</e:shortName>
-		<e:longName>Week Breaker -</e:longName>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/43c0e405-fc77-463a-9eae-efcdcce3237c">
+		<e:shortName>Week Breaker - XIK (KR)</e:shortName>
+		<e:longName>Week Breaker - XIK (KR)</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/ccb7bceb-731f-4ee9-aba7-70217e13b743-r_index-2026-12-30T17:00:00.000Z">
