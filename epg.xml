@@ -6,30 +6,6 @@
 		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e" />
-				<s:time time="T18:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/7a1abdd9-da46-4626-979e-2b0adbf0e202" />
-				<s:time time="T19:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/76e8eb76-3bde-4237-8fba-36da0c0df35d" />
-				<s:time time="T20:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/697ec05d-7548-4764-952d-bcabd3d5467e" />
-				<s:time time="T21:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/4471bcaf-0a89-475f-a5dd-11c85e57f0b8" />
-				<s:time time="T22:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/9ec3c22b-526e-48fe-b1af-53f38470be73" />
-				<s:time time="T23:00:00" duration="PT1H00M" recurs="MO" />
-			</s:programme>
-			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/f496dd11-1d2d-49e5-9518-06d3b5d28d70" />
 				<s:time time="T00:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
@@ -549,38 +525,68 @@
 				<e:memberOf id="crid://pcr.fm/show/44de4be9-534d-4f0f-8e75-5e86d9e64bdb" />
 				<s:time time="T23:00:00" duration="PT1H00M" recurs="SU" />
 			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/1775f74d-e488-48c0-b544-0179ef298371" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/aadeebab-80e7-4853-833f-aacaa98309f6" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/fd4ce413-4921-4c12-8da0-48b341e57145" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/8f02f460-fc7a-4c7c-b3ef-0e952b5ec7f3" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/0e95df24-c2e9-4a35-888c-6e98f214bdf9" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/3a536d2c-5ab7-4c0b-90f5-5462462af351" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/b3d93ff8-38e2-4f74-bc6b-38f3fd068c02" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/aaf149fa-2256-45d1-a258-b06d017c6474-r_index-2027-01-04T13:00:00.000Z" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/8e171265-bde5-4e1d-a02c-9c75e0ce786c-r_index-2027-01-04T14:00:00.000Z" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/c592b17b-4cf3-4781-a3b0-358f1658ebdf-r_index-2027-01-04T15:00:00.000Z" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/57f0d68c-3984-4d25-90ff-36cde7919829-r_index-2027-01-04T16:00:00.000Z" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/0367dc95-73d6-4ed4-8bac-c48bb489b7c6-r_index-2027-01-04T17:00:00.000Z" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/571770cd-dd5c-4b9c-b155-753071d768ad" />
+				<s:time time="T19:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/470facb0-345d-4892-9e31-113f22c7008e" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/afa255a3-435c-486b-919f-49400074ac84" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="MO" />
+			</s:programme>
 		</s:schedule>
 	</r:service>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e">
-		<e:shortName>Manuele Biagiotti (IT) - Build 075 Session</e:shortName>
-		<e:longName>Manuele Biagiotti (IT) - Build 075 Session</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/7a1abdd9-da46-4626-979e-2b0adbf0e202">
-		<e:shortName>LEVENT ER (US) - BILBAO SP</e:shortName>
-		<e:longName>LEVENT ER (US) - BILBAO SP</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/76e8eb76-3bde-4237-8fba-36da0c0df35d">
-		<e:shortName>Bad Monkey (TR) - RADIO SHOW 085</e:shortName>
-		<e:longName>Bad Monkey (TR) - RADIO SHOW 085</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/697ec05d-7548-4764-952d-bcabd3d5467e">
-		<e:shortName>Caboo (DE) - HALLO THERE</e:shortName>
-		<e:longName>Caboo (DE) - HALLO THERE</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/4471bcaf-0a89-475f-a5dd-11c85e57f0b8">
-		<e:shortName>LJP_MUSiK (DE) - Deep Meldic Drive</e:shortName>
-		<e:longName>LJP_MUSiK (DE) - Deep Meldic Drive</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9ec3c22b-526e-48fe-b1af-53f38470be73">
-		<e:shortName>Fedde Le Grand - Darklight Sessions</e:shortName>
-		<e:longName>Fedde Le Grand - Darklight Sessions</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/f496dd11-1d2d-49e5-9518-06d3b5d28d70">
 		<e:shortName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:shortName>
 		<e:longName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:longName>
@@ -1229,6 +1235,81 @@
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/44de4be9-534d-4f0f-8e75-5e86d9e64bdb">
 		<e:shortName>Antonia Sacco Groove Session / Disco Roots &amp; House Culture</e:shortName>
 		<e:longName>Antonia Sacco Groove Session / Disco Roots &amp; House Culture</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/1775f74d-e488-48c0-b544-0179ef298371">
+		<e:shortName>Tudo bem? - DJ Asturia (FR)</e:shortName>
+		<e:longName>Tudo bem? - DJ Asturia (FR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/aadeebab-80e7-4853-833f-aacaa98309f6">
+		<e:shortName>Rhythmic Layers - MANI (UK)</e:shortName>
+		<e:longName>Rhythmic Layers - MANI (UK)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/fd4ce413-4921-4c12-8da0-48b341e57145">
+		<e:shortName>Electronics - GMar (GR)</e:shortName>
+		<e:longName>Electronics - GMar (GR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/8f02f460-fc7a-4c7c-b3ef-0e952b5ec7f3">
+		<e:shortName>Deep &amp; Soul Capitulo - Indy Lopez (ES)</e:shortName>
+		<e:longName>Deep &amp; Soul Capitulo - Indy Lopez (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0e95df24-c2e9-4a35-888c-6e98f214bdf9">
+		<e:shortName>DJ Iggy Underground (ME) - House Klassikers</e:shortName>
+		<e:longName>DJ Iggy Underground (ME) - House Klassikers</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/3a536d2c-5ab7-4c0b-90f5-5462462af351">
+		<e:shortName>Gabry Sangineto (IT) - December Mix</e:shortName>
+		<e:longName>Gabry Sangineto (IT) - December Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/b3d93ff8-38e2-4f74-bc6b-38f3fd068c02">
+		<e:shortName>Gaty Lopez (ES) - Ibiza Time</e:shortName>
+		<e:longName>Gaty Lopez (ES) - Ibiza Time</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/aaf149fa-2256-45d1-a258-b06d017c6474-r_index-2027-01-04T13:00:00.000Z">
+		<e:shortName>Antonia Sacco Groove Session / Disco Roots &amp; House Culture</e:shortName>
+		<e:longName>Antonia Sacco Groove Session / Disco Roots &amp; House Culture</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/8e171265-bde5-4e1d-a02c-9c75e0ce786c-r_index-2027-01-04T14:00:00.000Z">
+		<e:shortName>Deep &amp; Soul Capitulo - Indy Lopez (ES)</e:shortName>
+		<e:longName>Deep &amp; Soul Capitulo - Indy Lopez (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/c592b17b-4cf3-4781-a3b0-358f1658ebdf-r_index-2027-01-04T15:00:00.000Z">
+		<e:shortName>Tudo bem? - DJ Asturia (FR)</e:shortName>
+		<e:longName>Tudo bem? - DJ Asturia (FR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/57f0d68c-3984-4d25-90ff-36cde7919829-r_index-2027-01-04T16:00:00.000Z">
+		<e:shortName>Rhythmic Layers - MANI (UK)</e:shortName>
+		<e:longName>Rhythmic Layers - MANI (UK)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0367dc95-73d6-4ed4-8bac-c48bb489b7c6-r_index-2027-01-04T17:00:00.000Z">
+		<e:shortName>Electronics - GMar (GR)</e:shortName>
+		<e:longName>Electronics - GMar (GR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/571770cd-dd5c-4b9c-b155-753071d768ad">
+		<e:shortName>JP Lantieri (FR) - Enigma Show 195</e:shortName>
+		<e:longName>JP Lantieri (FR) - Enigma Show 195</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/470facb0-345d-4892-9e31-113f22c7008e">
+		<e:shortName>Demy (EE) - XMAS Drum&amp;Bass Mix</e:shortName>
+		<e:longName>Demy (EE) - XMAS Drum&amp;Bass Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/afa255a3-435c-486b-919f-49400074ac84">
+		<e:shortName>Fedde Le Grand - Darklight Sessions</e:shortName>
+		<e:longName>Fedde Le Grand - Darklight Sessions</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
 </radio>
