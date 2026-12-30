@@ -6,30 +6,6 @@
 		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/d50dc506-2cf6-43aa-9c05-fd64aa3a52ba" />
-				<s:time time="T18:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/fd81a4ee-0d98-4129-ba6e-88081b137d8d" />
-				<s:time time="T19:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/7eb41ae4-6264-457b-87aa-db44110e94d4" />
-				<s:time time="T20:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/e5e71198-4d3a-413d-b174-88c3d7213355" />
-				<s:time time="T21:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/0c4055b0-0b9e-4ce0-99c5-8400cb4138ed" />
-				<s:time time="T22:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/c36df81d-820b-4c05-aff0-7001b7f4db3c" />
-				<s:time time="T23:00:00" duration="PT1H00M" recurs="TU" />
-			</s:programme>
-			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/96896c1a-1e1a-41e5-b100-9d32c4fc8ec1" />
 				<s:time time="T00:00:00" duration="PT1H00M" recurs="WE" />
 			</s:programme>
@@ -525,38 +501,84 @@
 				<e:memberOf id="crid://pcr.fm/show/afa255a3-435c-486b-919f-49400074ac84" />
 				<s:time time="T23:00:00" duration="PT1H00M" recurs="MO" />
 			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/a0fd1ac4-7e22-4e70-ac0b-c580ef47afc7" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/189190ff-2cc1-4701-8c2e-0147c9613b6b-r_index-2027-01-05T01:00:00.000Z" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/542d78aa-3e67-4e74-8777-5a2503fddddf" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/b77f9942-8cd2-4b71-a79c-43e9b480b05a" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/246fd208-cf58-47a8-9d64-15b60fec6aa2" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/0edc7584-10a8-46a0-ba28-6799331442ac" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/2d547410-aef1-4ee6-afed-a71468b75d16" />
+				<s:time time="T09:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/fb3facbd-8e37-493c-9960-b869caff7b52" />
+				<s:time time="T10:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/eec00b66-f4ee-487e-b329-1f5faff97964" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/704a5fc6-c7bc-4ad2-a5af-da20df7e29ca" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/36ee9caf-b445-4513-bcfe-4cdc396d35e7-r_index-2027-01-05T13:00:00.000Z" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/dafe8a64-fe06-4bed-aa24-308d92f00c5f-r_index-2027-01-05T14:00:00.000Z" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/556d1628-1d85-4ac0-aa03-c34264257a06-r_index-2027-01-05T15:00:00.000Z" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/441d1c14-640c-4c54-88f6-638bf57fbd45-r_index-2027-01-05T16:00:00.000Z" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/9bd56c51-033b-47a3-86b6-7627df537b3e-r_index-2027-01-05T17:00:00.000Z" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e" />
+				<s:time time="T18:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/7a1abdd9-da46-4626-979e-2b0adbf0e202" />
+				<s:time time="T20:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/4471bcaf-0a89-475f-a5dd-11c85e57f0b8" />
+				<s:time time="T22:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/51851239-7d17-4261-aaf2-e61d8a394796-r_index-2027-01-05T23:00:00.000Z" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="TU" />
+			</s:programme>
 		</s:schedule>
 	</r:service>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/d50dc506-2cf6-43aa-9c05-fd64aa3a52ba">
-		<e:shortName>Stanford (NL) - Live At Stiletto Lingerie Club</e:shortName>
-		<e:longName>Stanford (NL) - Live At Stiletto Lingerie Club</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/fd81a4ee-0d98-4129-ba6e-88081b137d8d">
-		<e:shortName>Dj Patisso (IT) - PODCAST N.10</e:shortName>
-		<e:longName>Dj Patisso (IT) - PODCAST N.10</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/7eb41ae4-6264-457b-87aa-db44110e94d4">
-		<e:shortName>Aegean Barish (UK) - Echoes of Techno Vol.3</e:shortName>
-		<e:longName>Aegean Barish (UK) - Echoes of Techno Vol.3</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/e5e71198-4d3a-413d-b174-88c3d7213355">
-		<e:shortName>LJP_MUSiK (DE) - Lost in the Journey of Pattern</e:shortName>
-		<e:longName>LJP_MUSiK (DE) - Lost in the Journey of Pattern</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0c4055b0-0b9e-4ce0-99c5-8400cb4138ed">
-		<e:shortName>ERNES TOKTA (ES) - SESSION 54</e:shortName>
-		<e:longName>ERNES TOKTA (ES) - SESSION 54</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/c36df81d-820b-4c05-aff0-7001b7f4db3c">
-		<e:shortName>Radiant Waves - BigT (LV)</e:shortName>
-		<e:longName>Radiant Waves - BigT (LV)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/96896c1a-1e1a-41e5-b100-9d32c4fc8ec1">
 		<e:shortName>Revival Melodic - Luisma Herrera GUEST Emily Sai</e:shortName>
 		<e:longName>Revival Melodic - Luisma Herrera GUEST Emily Sai</e:longName>
@@ -1175,6 +1197,101 @@
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/afa255a3-435c-486b-919f-49400074ac84">
 		<e:shortName>Fedde Le Grand - Darklight Sessions</e:shortName>
 		<e:longName>Fedde Le Grand - Darklight Sessions</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/a0fd1ac4-7e22-4e70-ac0b-c580ef47afc7">
+		<e:shortName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:shortName>
+		<e:longName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/189190ff-2cc1-4701-8c2e-0147c9613b6b-r_index-2027-01-05T01:00:00.000Z">
+		<e:shortName>SOUNDBUSTERS - Cheda DJ (ES)</e:shortName>
+		<e:longName>SOUNDBUSTERS - Cheda DJ (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/542d78aa-3e67-4e74-8777-5a2503fddddf">
+		<e:shortName>Esta La Musica - Graham Gold (UK)</e:shortName>
+		<e:longName>Esta La Musica - Graham Gold (UK)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/b77f9942-8cd2-4b71-a79c-43e9b480b05a">
+		<e:shortName>IBIZA WORLD CLUB TOUR Radio Show - Adriatique (CH)</e:shortName>
+		<e:longName>IBIZA WORLD CLUB TOUR Radio Show - Adriatique (CH)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/246fd208-cf58-47a8-9d64-15b60fec6aa2">
+		<e:shortName>SMYLZ (ES) - Guest Mix</e:shortName>
+		<e:longName>SMYLZ (ES) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/0edc7584-10a8-46a0-ba28-6799331442ac">
+		<e:shortName>Moshino (BG) - Not so Deep Dubstep</e:shortName>
+		<e:longName>Moshino (BG) - Not so Deep Dubstep</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/2d547410-aef1-4ee6-afed-a71468b75d16">
+		<e:shortName>Iness (DK) - &quot;XSTATIC in the PRISON 2026&quot;</e:shortName>
+		<e:longName>Iness (DK) - &quot;XSTATIC in the PRISON 2026&quot;</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/fb3facbd-8e37-493c-9960-b869caff7b52">
+		<e:shortName>Granfunkk (IT) - Cafe de Flore</e:shortName>
+		<e:longName>Granfunkk (IT) - Cafe de Flore</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/eec00b66-f4ee-487e-b329-1f5faff97964">
+		<e:shortName>Buzardd (CO) - Laguna</e:shortName>
+		<e:longName>Buzardd (CO) - Laguna</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/704a5fc6-c7bc-4ad2-a5af-da20df7e29ca">
+		<e:shortName>Mevil (BR) - Guest Mix</e:shortName>
+		<e:longName>Mevil (BR) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/36ee9caf-b445-4513-bcfe-4cdc396d35e7-r_index-2027-01-05T13:00:00.000Z">
+		<e:shortName>SOUNDBUSTERS - Cheda DJ (ES)</e:shortName>
+		<e:longName>SOUNDBUSTERS - Cheda DJ (ES)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/dafe8a64-fe06-4bed-aa24-308d92f00c5f-r_index-2027-01-05T14:00:00.000Z">
+		<e:shortName>Fedde Le Grand - Darklight Sessions</e:shortName>
+		<e:longName>Fedde Le Grand - Darklight Sessions</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/556d1628-1d85-4ac0-aa03-c34264257a06-r_index-2027-01-05T15:00:00.000Z">
+		<e:shortName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:shortName>
+		<e:longName>THE LEGENDARY RADIO SHOW by BLACK LEGEND</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/441d1c14-640c-4c54-88f6-638bf57fbd45-r_index-2027-01-05T16:00:00.000Z">
+		<e:shortName>IBIZA WORLD CLUB TOUR Radio Show</e:shortName>
+		<e:longName>IBIZA WORLD CLUB TOUR Radio Show</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9bd56c51-033b-47a3-86b6-7627df537b3e-r_index-2027-01-05T17:00:00.000Z">
+		<e:shortName>Esta La Musica - Graham Gold (UK)</e:shortName>
+		<e:longName>Esta La Musica - Graham Gold (UK)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/9e02ef50-b3c0-4815-b5a2-c1bddd60ee6e">
+		<e:shortName>Manuele Biagiotti (IT) - Build 075 Session</e:shortName>
+		<e:longName>Manuele Biagiotti (IT) - Build 075 Session</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/7a1abdd9-da46-4626-979e-2b0adbf0e202">
+		<e:shortName>LEVENT ER (US) - BILBAO SP</e:shortName>
+		<e:longName>LEVENT ER (US) - BILBAO SP</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/4471bcaf-0a89-475f-a5dd-11c85e57f0b8">
+		<e:shortName>LJP_MUSiK (DE) - Deep Meldic Drive</e:shortName>
+		<e:longName>LJP_MUSiK (DE) - Deep Meldic Drive</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/51851239-7d17-4261-aaf2-e61d8a394796-r_index-2027-01-05T23:00:00.000Z">
+		<e:shortName>Radiant Waves - BigT (LV)</e:shortName>
+		<e:longName>Radiant Waves - BigT (LV)</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
 </radio>
