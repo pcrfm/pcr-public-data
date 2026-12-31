@@ -6,50 +6,6 @@
 		<e:link url="http://onlineradiobox.com/ee/pcr/" description="Listen on Onlineradiobox" />
 		<s:schedule>
 			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/50b45f28-cdf9-44df-a035-a9c5bdf308ab" />
-				<s:time time="T13:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/59577474-0b73-4adf-ba18-9ec382667c87" />
-				<s:time time="T14:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/c77f597e-ae40-4166-b870-7489b8b27b86" />
-				<s:time time="T15:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/43c0e405-fc77-463a-9eae-efcdcce3237c" />
-				<s:time time="T16:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/bdcaa754-02d8-41be-9491-e53bd1f3f554" />
-				<s:time time="T17:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/98247d67-acaa-40bc-932d-a712b1507885" />
-				<s:time time="T18:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/30f6f402-0bf5-4398-b01a-26b81b0b6434" />
-				<s:time time="T19:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/b75fa26a-83aa-4750-8d77-e21f97007aea" />
-				<s:time time="T20:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/12603198-34b3-4c0d-a9a6-15f2cb1062d4" />
-				<s:time time="T21:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/3aa8e6bf-05a9-417e-b5b4-21a99ab28405" />
-				<s:time time="T22:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
-				<e:memberOf id="crid://pcr.fm/show/69835ca7-3154-4c9d-937d-fc5ddb423443" />
-				<s:time time="T23:00:00" duration="PT1H00M" recurs="WE" />
-			</s:programme>
-			<s:programme>
 				<e:memberOf id="crid://pcr.fm/show/55622dba-98a1-4668-9864-3b416eae34b9" />
 				<s:time time="T00:00:00" duration="PT1H00M" recurs="TH" />
 			</s:programme>
@@ -573,63 +529,80 @@
 				<e:memberOf id="crid://pcr.fm/show/7cb99ae2-8ed0-48ea-ae9f-5046540e637b" />
 				<s:time time="T23:00:00" duration="PT1H00M" recurs="TU" />
 			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/76dd7a91-05bb-4a8e-bb6d-082281b65454" />
+				<s:time time="T00:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/14b673dd-7a24-47ff-bca5-4832ff08b6a3" />
+				<s:time time="T01:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/bed1d09a-98ec-4d61-827a-42d49efb03a6" />
+				<s:time time="T02:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/a37a298e-75da-477e-b8f6-026866960de7" />
+				<s:time time="T03:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/e2876907-03e9-4f7e-b216-49276ae6e563" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/e433966e-0f98-4bdb-b6e1-f25cd4bfdbb4" />
+				<s:time time="T04:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/eec00b66-f4ee-487e-b329-1f5faff97964" />
+				<s:time time="T05:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/56f0b588-a7b1-4c60-8dc6-0d699bc2f5bc" />
+				<s:time time="T06:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/677280ae-813d-4d92-8b56-4f294ec49dcd" />
+				<s:time time="T07:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/7cae4f58-096a-492b-9408-3a59948510a9" />
+				<s:time time="T08:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/d42300d9-16b5-43a9-8f53-cd9a10139b62" />
+				<s:time time="T11:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/cbb405c5-f5cc-4774-adab-52850b574a08" />
+				<s:time time="T12:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/796ecfcc-6af8-47f1-9c30-b71e0e61a398-r_index-2027-01-06T13:00:00.000Z" />
+				<s:time time="T13:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/d76a32a3-422f-4108-8bc2-f5af3eac81d0-r_index-2027-01-06T14:00:00.000Z" />
+				<s:time time="T14:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/bbada81d-e6bb-4d39-9bc6-e5da4b5ba89e-r_index-2027-01-06T15:00:00.000Z" />
+				<s:time time="T15:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/32c229f9-2f35-4716-8b09-4a8ccfd43014-r_index-2027-01-06T16:00:00.000Z" />
+				<s:time time="T16:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/ccb7bceb-731f-4ee9-aba7-70217e13b743-r_index-2027-01-06T17:00:00.000Z" />
+				<s:time time="T17:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
+			<s:programme>
+				<e:memberOf id="crid://pcr.fm/show/bb192a0b-d7b3-4bba-ad2a-df4a50d507c2-r_index-2027-01-06T23:00:00.000Z" />
+				<s:time time="T23:00:00" duration="PT1H00M" recurs="WE" />
+			</s:programme>
 		</s:schedule>
 	</r:service>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/50b45f28-cdf9-44df-a035-a9c5bdf308ab">
-		<e:shortName>VOICE OF LETHE - Pyra (IR)</e:shortName>
-		<e:longName>VOICE OF LETHE - Pyra (IR)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/59577474-0b73-4adf-ba18-9ec382667c87">
-		<e:shortName>Radiant Waves - BigT (LV)</e:shortName>
-		<e:longName>Radiant Waves - BigT (LV)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/c77f597e-ae40-4166-b870-7489b8b27b86">
-		<e:shortName>Revival Melodic - Luisma Ferrera</e:shortName>
-		<e:longName>Revival Melodic - Luisma Ferrera</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/43c0e405-fc77-463a-9eae-efcdcce3237c">
-		<e:shortName>Week Breaker - XIK (KR)</e:shortName>
-		<e:longName>Week Breaker - XIK (KR)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bdcaa754-02d8-41be-9491-e53bd1f3f554">
-		<e:shortName>AfterMe - Laura Lusten (CH)</e:shortName>
-		<e:longName>AfterMe - Laura Lusten (CH)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/98247d67-acaa-40bc-932d-a712b1507885">
-		<e:shortName>Ilka Lichi (TR) - Blue Room 004</e:shortName>
-		<e:longName>Ilka Lichi (TR) - Blue Room 004</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/30f6f402-0bf5-4398-b01a-26b81b0b6434">
-		<e:shortName>Saintpaul (IT) - Mixato EP1</e:shortName>
-		<e:longName>Saintpaul (IT) - Mixato EP1</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/b75fa26a-83aa-4750-8d77-e21f97007aea">
-		<e:shortName>Zap'al'odd  (AT) - Fein vom Acker 2039</e:shortName>
-		<e:longName>Zap'al'odd  (AT) - Fein vom Acker 2039</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/12603198-34b3-4c0d-a9a6-15f2cb1062d4">
-		<e:shortName>DJ M (US) -Forever</e:shortName>
-		<e:longName>DJ M (US) -Forever</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/3aa8e6bf-05a9-417e-b5b4-21a99ab28405">
-		<e:shortName>BART X (IT) - Guest Mix</e:shortName>
-		<e:longName>BART X (IT) - Guest Mix</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
-	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/69835ca7-3154-4c9d-937d-fc5ddb423443">
-		<e:shortName>PULSE Radio Show - Logan (HU)</e:shortName>
-		<e:longName>PULSE Radio Show - Logan (HU)</e:longName>
-		<e:link description="PCR.fm" url="https://pcr.fm" />
-	</s:programmeGroup>
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/55622dba-98a1-4668-9864-3b416eae34b9">
 		<e:shortName>Clubbeatz - Indy Lopez (ES)</e:shortName>
 		<e:longName>Clubbeatz - Indy Lopez (ES)</e:longName>
@@ -1283,6 +1256,96 @@
 	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/7cb99ae2-8ed0-48ea-ae9f-5046540e637b">
 		<e:shortName>Radiant Waves - BigT (LV)</e:shortName>
 		<e:longName>Radiant Waves - BigT (LV)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/76dd7a91-05bb-4a8e-bb6d-082281b65454">
+		<e:shortName>Revival Melodic - Luisma Herrera</e:shortName>
+		<e:longName>Revival Melodic - Luisma Herrera</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/14b673dd-7a24-47ff-bca5-4832ff08b6a3">
+		<e:shortName>Week Breaker - XIK (KR)</e:shortName>
+		<e:longName>Week Breaker - XIK (KR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bed1d09a-98ec-4d61-827a-42d49efb03a6">
+		<e:shortName>AfterMe - Laura Lusten (CH)</e:shortName>
+		<e:longName>AfterMe - Laura Lusten (CH)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/a37a298e-75da-477e-b8f6-026866960de7">
+		<e:shortName>VOICE OF LETHE - Pyra (IR)</e:shortName>
+		<e:longName>VOICE OF LETHE - Pyra (IR)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/e2876907-03e9-4f7e-b216-49276ae6e563">
+		<e:shortName>Scentsbeatz (IT) - Guest Mix</e:shortName>
+		<e:longName>Scentsbeatz (IT) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/e433966e-0f98-4bdb-b6e1-f25cd4bfdbb4">
+		<e:shortName>Gizza (TR) - LIVE SET MINIMAL//TECH</e:shortName>
+		<e:longName>Gizza (TR) - LIVE SET MINIMAL//TECH</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/eec00b66-f4ee-487e-b329-1f5faff97964">
+		<e:shortName>Buzardd (CO) - Laguna</e:shortName>
+		<e:longName>Buzardd (CO) - Laguna</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/56f0b588-a7b1-4c60-8dc6-0d699bc2f5bc">
+		<e:shortName>Michael Gray (UK) - Guest Mix</e:shortName>
+		<e:longName>Michael Gray (UK) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/677280ae-813d-4d92-8b56-4f294ec49dcd">
+		<e:shortName>The Freeman (CL) - Guest Mix</e:shortName>
+		<e:longName>The Freeman (CL) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/7cae4f58-096a-492b-9408-3a59948510a9">
+		<e:shortName>BRUIN (UK) - Guest Mix</e:shortName>
+		<e:longName>BRUIN (UK) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/d42300d9-16b5-43a9-8f53-cd9a10139b62">
+		<e:shortName>dj ari's style (FR) - Tech House EP06</e:shortName>
+		<e:longName>dj ari's style (FR) - Tech House EP06</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/cbb405c5-f5cc-4774-adab-52850b574a08">
+		<e:shortName>MORTEN (DK) - Guest Mix</e:shortName>
+		<e:longName>MORTEN (DK) - Guest Mix</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/796ecfcc-6af8-47f1-9c30-b71e0e61a398-r_index-2027-01-06T13:00:00.000Z">
+		<e:shortName>VOICE OF LETHE -</e:shortName>
+		<e:longName>VOICE OF LETHE -</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/d76a32a3-422f-4108-8bc2-f5af3eac81d0-r_index-2027-01-06T14:00:00.000Z">
+		<e:shortName>Radiant Waves - BigT (LV)</e:shortName>
+		<e:longName>Radiant Waves - BigT (LV)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bbada81d-e6bb-4d39-9bc6-e5da4b5ba89e-r_index-2027-01-06T15:00:00.000Z">
+		<e:shortName>Revival Melodic - Luisma Ferrera</e:shortName>
+		<e:longName>Revival Melodic - Luisma Ferrera</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/32c229f9-2f35-4716-8b09-4a8ccfd43014-r_index-2027-01-06T16:00:00.000Z">
+		<e:shortName>Week Breaker -</e:shortName>
+		<e:longName>Week Breaker -</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/ccb7bceb-731f-4ee9-aba7-70217e13b743-r_index-2027-01-06T17:00:00.000Z">
+		<e:shortName>AfterMe - Laura Lusten (CH)</e:shortName>
+		<e:longName>AfterMe - Laura Lusten (CH)</e:longName>
+		<e:link description="PCR.fm" url="https://pcr.fm" />
+	</s:programmeGroup>
+	<s:programmeGroup xml:lang="en" id="crid://pcr.fm/show/bb192a0b-d7b3-4bba-ad2a-df4a50d507c2-r_index-2027-01-06T23:00:00.000Z">
+		<e:shortName>PULSE Radio Show</e:shortName>
+		<e:longName>PULSE Radio Show</e:longName>
 		<e:link description="PCR.fm" url="https://pcr.fm" />
 	</s:programmeGroup>
 </radio>
